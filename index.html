@@ -215,8 +215,8 @@ body.locked .layout{display:none}
     </div>
 
     <section class="stats">
-      <div class="stat s-red"><div><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><small>Aplikasi terhubung</small></div><strong id="n-app">28</strong></div>
-      <div class="stat s-ink"><div><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div><small>Kelompok pengguna</small></div><strong id="n-grp">6</strong></div>
+      <div class="stat s-red"><div><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div><small>Aplikasi terhubung</small></div><strong id="n-app">30</strong></div>
+      <div class="stat s-ink"><div><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div><small>Kelompok pengguna</small></div><strong id="n-grp">7</strong></div>
       <div class="stat s-green"><div><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></div><small>Status sistem</small></div><strong>Aktif</strong></div>
       <div class="stat s-amber"><div><div class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><small>Pembaruan terakhir</small></div><strong id="n-upd">-</strong></div>
     </section>
@@ -252,18 +252,21 @@ const GROUPS = {
   spv:   {name:"Supervisor",    chip:"c-green", icon:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>'},
   bkl:   {name:"Bengkel",       chip:"c-blue",  icon:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>'},
   audit: {name:"Audit",         chip:"c-red",   icon:'<path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>'},
-  partman:{name:"Partman",       chip:"c-blue",  icon:'<path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/>'}
+  partman:{name:"Partman",       chip:"c-blue",  icon:'<path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/>'},
+  kepadm:{name:"Kepala Administrasi", chip:"c-green", icon:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/>'}
 };
 // Tanggal cadangan (dipakai jika tanggal otomatis tidak bisa dibaca)
-const LAST_UPDATE = "27 Nov 2026";
+const LAST_UPDATE = "12 Des 2026";
 // Opsional: isi "pemilik/nama-repo" GitHub (repo harus public) agar tanggal diambil dari commit terakhir
 const GITHUB_REPO = "";
 const APPS = [
   {n:"Management", d:"Ringkasan seluruh grup Perintis untuk manajemen.", g:"mgmt", pic:"Manajemen", u:"https://perintis-group.vercel.app/", ic:"amber"},
   {n:"Operation Manager", d:"Dashboard piutang showroom semua cabang.", g:"mgmt", pic:"Operation Manager", u:"https://dashboard-piutang-showroom.vercel.app/", ic:"amber"},
-  {n:"Aktiva Gatsu", d:"Pencatatan dan pantauan aktiva tetap Gatsu.", g:"mgmt", pic:"Manajemen", u:"https://aktiva-tetap.vercel.app/", ic:"amber"},
-  {n:"Aktiva Adam Malik", d:"Pencatatan dan pantauan aktiva tetap Adam Malik.", g:"mgmt", pic:"Manajemen", u:"https://aktiva-adam-malik.vercel.app/", ic:"amber"},
-  {n:"Aktiva Tritura", d:"Pencatatan dan pantauan aktiva tetap Tritura.", g:"mgmt", pic:"Manajemen", u:"https://aktiva-tritura.vercel.app/", ic:"amber"},
+  {n:"Aktiva All Cabang", d:"Pencatatan dan pantauan aktiva tetap semua cabang.", g:"mgmt", pic:"Manajemen", u:"https://aktiva-tetap.vercel.app/", ic:"amber"},
+  {n:"Aktiva Adam Malik", d:"Pencatatan dan pantauan aktiva tetap Adam Malik.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-adam-malik.vercel.app/", ic:"green"},
+  {n:"Aktiva Tritura", d:"Pencatatan dan pantauan aktiva tetap Tritura.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-tritura.vercel.app/", ic:"green"},
+  {n:"Aktiva Flamboyan", d:"Pencatatan dan pantauan aktiva tetap Flamboyan.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-flamboyan.vercel.app/", ic:"green"},
+  {n:"Aktiva Gatsu", d:"Pencatatan dan pantauan aktiva tetap Gatsu.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-gatsu.vercel.app/", ic:"green"},
   {n:"Kepala Cabang Gatsu", d:"Dashboard piutang cabang Gatsu.", g:"cab", pic:"Hery Juntak", u:"https://dashboardpiutanggatsu.vercel.app/", ic:"amber"},
   {n:"Kepala Cabang Flamboyan", d:"Dashboard piutang cabang Flamboyan.", g:"cab", pic:"Benny Leonardi", u:"https://piutangflamboyan.vercel.app/", ic:"amber"},
   {n:"Kepala Cabang Gagak Hitam", d:"Dashboard piutang cabang Gagak Hitam.", g:"cab", pic:"Halim Lucas", u:"https://piutanggagakhitam.vercel.app/", ic:"amber"},
