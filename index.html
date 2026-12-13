@@ -248,12 +248,12 @@ body.locked .layout{display:none}
 <script>
 const GROUPS = {
   mgmt:  {name:"Manajemen",     chip:"c-red",   icon:'<path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/>'},
+  kepadm:{name:"Administrasi", chip:"c-green", icon:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/>'},
   cab:   {name:"Cabang",        chip:"c-amber", icon:'<path d="M3 21h18M6 21V7h12v14M10 11h4M10 15h4"/>'},
   spv:   {name:"Supervisor",    chip:"c-green", icon:'<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>'},
   bkl:   {name:"Bengkel",       chip:"c-blue",  icon:'<path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/>'},
   audit: {name:"Audit",         chip:"c-red",   icon:'<path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>'},
-  partman:{name:"Partman",       chip:"c-blue",  icon:'<path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/>'},
-  kepadm:{name:"Kepala Administrasi", chip:"c-green", icon:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/>'}
+  partman:{name:"Partman",       chip:"c-blue",  icon:'<path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/>'}
 };
 // Tanggal cadangan (dipakai jika tanggal otomatis tidak bisa dibaca)
 const LAST_UPDATE = "12 Des 2026";
@@ -263,10 +263,10 @@ const APPS = [
   {n:"Management", d:"Ringkasan seluruh grup Perintis untuk manajemen.", g:"mgmt", pic:"Manajemen", u:"https://perintis-group.vercel.app/", ic:"amber"},
   {n:"Operation Manager", d:"Dashboard piutang showroom semua cabang.", g:"mgmt", pic:"Operation Manager", u:"https://dashboard-piutang-showroom.vercel.app/", ic:"amber"},
   {n:"Aktiva All Cabang", d:"Pencatatan dan pantauan aktiva tetap semua cabang.", g:"mgmt", pic:"Manajemen", u:"https://aktiva-tetap.vercel.app/", ic:"amber"},
-  {n:"Aktiva Gatsu", d:"Pencatatan dan pantauan aktiva tetap Gatsu.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-gatsu.vercel.app/", ic:"green"},
-  {n:"Aktiva Adam Malik", d:"Pencatatan dan pantauan aktiva tetap Adam Malik.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-adam-malik.vercel.app/", ic:"green"},
-  {n:"Aktiva Tritura", d:"Pencatatan dan pantauan aktiva tetap Tritura.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-tritura.vercel.app/", ic:"green"},
-  {n:"Aktiva Flamboyan", d:"Pencatatan dan pantauan aktiva tetap Flamboyan.", g:"kepadm", pic:"Kepala Administrasi", u:"https://aktiva-flamboyan.vercel.app/", ic:"green"},
+  {n:"Aktiva Gatsu", d:"Pencatatan dan pantauan aktiva tetap Gatsu.", g:"kepadm", pic:"Administrasi", u:"https://aktiva-gatsu.vercel.app/", ic:"green"},
+  {n:"Aktiva Adam Malik", d:"Pencatatan dan pantauan aktiva tetap Adam Malik.", g:"kepadm", pic:"Administrasi", u:"https://aktiva-adam-malik.vercel.app/", ic:"green"},
+  {n:"Aktiva Tritura", d:"Pencatatan dan pantauan aktiva tetap Tritura.", g:"kepadm", pic:"Administrasi", u:"https://aktiva-tritura.vercel.app/", ic:"green"},
+  {n:"Aktiva Flamboyan", d:"Pencatatan dan pantauan aktiva tetap Flamboyan.", g:"kepadm", pic:"Administrasi", u:"https://aktiva-flamboyan.vercel.app/", ic:"green"},
   {n:"Kepala Cabang Gatsu", d:"Dashboard piutang cabang Gatsu.", g:"cab", pic:"Hery Juntak", u:"https://dashboardpiutanggatsu.vercel.app/", ic:"amber"},
   {n:"Kepala Cabang Flamboyan", d:"Dashboard piutang cabang Flamboyan.", g:"cab", pic:"Benny Leonardi", u:"https://piutangflamboyan.vercel.app/", ic:"amber"},
   {n:"Kepala Cabang Gagak Hitam", d:"Dashboard piutang cabang Gagak Hitam.", g:"cab", pic:"Halim Lucas", u:"https://piutanggagakhitam.vercel.app/", ic:"amber"},
